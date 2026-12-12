@@ -2,7 +2,7 @@
 
 FinResearch AI is a Retrieval-Augmented Generation (RAG) app for financial analysts. You upload annual reports, quarterly results and investor presentations as PDFs. You can then ask questions about them, compare companies, and generate structured summaries. Every answer is grounded in the uploaded documents and cites the document name and page number.
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Problem statement
 
@@ -194,11 +194,11 @@ To change the key later, open the app's **Settings → Secrets**.
 
 | Research assistant with source cards | Company comparison |
 |---|---|
-| ![Assistant](screenshots/assistant.png) | ![Comparison](screenshots/comparison.png) |
+| ![Assistant](assistant.png) | ![Comparison](comparison.png) |
 
 | Document library |
 |---|
-| ![Library](screenshots/library.png) |
+| ![Library](library.png) |
 
 *The screenshots were taken without a Gemini key, so the assistant shows the retrieved passages instead of a generated answer.*
 
