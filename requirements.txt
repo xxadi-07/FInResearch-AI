@@ -1,0 +1,12 @@
+# Use the CPU-only build of PyTorch (much smaller; Streamlit Community Cloud has no GPU)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch  # CPU build from the index above
+# Versions below are the ones tested with this project
+streamlit==1.68.0
+google-genai==3.9.0
+sentence-transformers==6.3.0
+chromadb==1.5.9
+pymupdf==2.2
+pandas==3.1.2
+python-dotenv==1.2.4
+pytest==9.2.0
